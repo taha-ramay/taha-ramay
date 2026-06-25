@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Taha Ramay
 
-<!--
-**taha-ramay/taha-ramay** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Embedded Software Engineer
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Embedded C/C++
+- ESP32 Development
+- FreeRTOS
+- Qt/QML
+- Linux
+- STM32
+- CAN Communication
+- UART/SPI/I2C
+
+## Current Focus
+
+- Embedded Linux
+- Modern C++
+- Qt/QML Applications
+- Automotive Systems
+
+## Featured Projects
+
+### Battery Management System
+Description...
+
+### Temperature Monitoring System
+Description...
+
+### CAN Bus Analyzer
+Description...
+
+## Experience
+
+- Embedded Firmware Development
+- Driver Development
+- RTOS Applications
+
+## Contact
+
+LinkedIn: ...
+Email: ...
